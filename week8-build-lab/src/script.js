@@ -7,3 +7,5 @@ function calculateTotal(a, b) {
 }
 
 console.log(calculateTotal(5, 10));
+let projectTitle = "WDDM 126 Final Project";
+console.log(projectTitle);
